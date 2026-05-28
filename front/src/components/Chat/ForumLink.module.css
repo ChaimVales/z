@@ -1,0 +1,14 @@
+/* סגנון קישור הפורום */
+
+.link {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  color: var(--color-primary);
+  font-size: var(--font-size-xs);
+  text-decoration: none;
+}
+
+.link:hover {
+  text-decoration: underline;
+}

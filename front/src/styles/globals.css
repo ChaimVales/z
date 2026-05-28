@@ -1,0 +1,26 @@
+/* סגנונות גלובליים נוספים על reset ועל variables */
+
+@import './variables.css';
+@import './reset.css';
+
+/* גלילה דקה תואמת RTL */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-border);
+  border-radius: var(--radius-sm);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-text-muted);
+}
+
+/* מצב פוקוס נראה לנגישות */
+:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}

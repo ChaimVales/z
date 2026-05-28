@@ -1,0 +1,9 @@
+/* סגנון משותף לכפתורי משוב */
+
+.active {
+  color: var(--color-success);
+}
+
+.activeDislike {
+  color: var(--color-danger);
+}

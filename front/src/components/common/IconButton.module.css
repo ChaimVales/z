@@ -1,0 +1,13 @@
+/* סגנון כפתור אייקון - גודל קבוע ועיגול */
+
+.iconBtn {
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  border-radius: var(--radius-md);
+}
+
+.iconBtn svg {
+  width: 16px;
+  height: 16px;
+}

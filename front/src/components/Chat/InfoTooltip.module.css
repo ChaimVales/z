@@ -1,0 +1,37 @@
+/* סגנון חלונית מידע (Dialog) */
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: var(--z-dialog);
+}
+
+.content {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: var(--color-surface);
+  color: var(--color-text);
+  padding: var(--space-5);
+  border-radius: var(--radius-lg);
+  width: min(420px, 90vw);
+  max-height: 80vh;
+  overflow-y: auto;
+  z-index: var(--z-dialog);
+  box-shadow: var(--shadow-md);
+}
+
+.title {
+  font-size: var(--font-size-md);
+  margin: var(--space-3) 0 var(--space-2);
+  font-weight: 600;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  color: var(--color-text-muted);
+}
